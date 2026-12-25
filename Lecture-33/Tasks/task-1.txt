@@ -1,0 +1,12 @@
+Write a program which takes numbers from a file called "numbers.in" 
+it finds out sum,min,max,average 
+and writes the data to a file called "numbers.out" 
+
+sample input: (numbers.in)
+1 2 3 4 5 
+
+sample output: (numbers.out)
+Sum: 15 
+Min: 1 
+Max: 5 
+Average: 3 
